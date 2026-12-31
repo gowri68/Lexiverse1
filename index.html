@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="LexiVerse: dictionary, wordbook, revision and quiz">
+<title>LexiVerse | Dictionary and Word Lookup</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><strong>LexiVerse</strong><nav><a href="#search">Search</a><a href="#wordbook">Wordbook</a><a href="#practice">Practice</a></nav></header>
+<main>
+<section id="search">
+  <h1>Discover words</h1>
+  <p>Word of the day: <button id="daily"></button></p>
+  <form id="form">
+    <label for="input">Search a word</label>
+    <div class="row"><input id="input" autocomplete="off"><button>Search</button></div>
+    <ul id="suggestions" role="listbox"></ul>
+  </form>
+  <p id="recent"></p>
+  <article id="result" class="card" aria-live="polite">Search a word to see its meaning.</article>
+</section>
+<section id="wordbook">
+  <h2>Wordbook</h2>
+  <label for="filter">Filter by word or tag</label>
+  <input id="filter">
+  <button id="csv">Export CSV</button><button id="json">Export JSON</button>
+  <div id="list" class="grid"></div>
+</section>
+<section id="practice">
+  <h2>Practice</h2>
+  <div class="grid">
+    <div class="card"><h3>Revision</h3><div id="revision" aria-live="polite"></div><button id="revise">Start revision</button></div>
+    <div class="card"><h3>Quiz</h3><div id="quiz" aria-live="polite">Save at least 4 words.</div><button id="start">Start quiz</button></div>
+  </div>
+</section>
+</main>
+<footer>Definitions: Free Dictionary API (dictionaryapi.dev)</footer>
+<script src="script.js"></script>
+</body>
+</html>
